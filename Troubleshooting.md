@@ -17,7 +17,7 @@ Try to build and use recent st-util. [Details.](https://github.com/texane/stlink
 
 Build directory name and configuration name should not contain non-ASCII symbols.
 
-### Message: GDB terminated unexpectedly (code 1)
+### How to specify python variables (Message: GDB terminated unexpectedly (code 1))
 
 Write file named arm-none-eabi-gdb-py.bat and use as debugger:
 ```
